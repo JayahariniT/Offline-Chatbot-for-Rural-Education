@@ -4,7 +4,7 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_community.llms import Ollama
 
 # Set up the Streamlit app
-st.set_page_config(page_title="Gowtham's Chatbot", layout="centered")
+st.set_page_config(page_title="Bhim's Chatbot", layout="centered")
 st.title("🤖 Bhim")
 
 # Initialize chat history
